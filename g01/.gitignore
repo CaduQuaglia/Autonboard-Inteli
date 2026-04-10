@@ -1,0 +1,31 @@
+# Build / compiled
+dist/
+out-tsc/
+tmp/
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment
+.env*
+!.env.example
+
+# Angular cache
+.angular/
+
+# Uploads (IMPORTANT)
+src/uploads/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Misc
+.sass-cache/
+coverage/
+.DS_Store
+Thumbs.db
